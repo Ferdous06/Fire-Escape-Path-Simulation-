@@ -1,11 +1,15 @@
 # depslib dependency file v1.0
-1795277922 source:c:\users\user\onedrive\desktop\fireescapepathsimulation\main.cpp
-	<windows.h>
+1796488474 source:c:\users\user\onedrive\desktop\fireescapepathsimulation\main.cpp
 	<GL/glut.h>
+	<windows.h>
+	<mmsystem.h>
+	<cstdint>
 	<cmath>
 	<cstdlib>
 	<cstdio>
 	<cstring>
+	<ctime>
+	<vector>
 
 1795157591 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\glut.h
 	"freeglut_std.h"
